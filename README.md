@@ -25,13 +25,13 @@ It won't launch After Effects by itself, and it won't let two scripts run at onc
 As an agent skill, with the [skills CLI](https://skills.sh):
 
 ```bash
-npx skills add sagarmohansingh02-cloud/after-effects-scripting
+npx skills add Sagarmohann/after-effects-scripting
 ```
 
 Or clone it and use the script directly:
 
 ```bash
-git clone https://github.com/sagarmohansingh02-cloud/after-effects-scripting
+git clone https://github.com/Sagarmohann/after-effects-scripting
 ```
 
 ## Scope
